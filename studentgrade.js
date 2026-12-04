@@ -7,7 +7,7 @@
  * 6). git status: "new file added 'app.js' to see/check the result of the work/state changes, 
  * 7). NOW utilize source control externsion 'NOTE: the state changes can be remove or add from source control extension or command line, 
  * 8). git commit -m: 'first code i wrote'. and it will commit the changes ready for publsihing, but if its been published now the code will have nowhere to go, 
- * 9). git rwmote add origin https://github.com/Okomoses/dsa-sa-class.git: to add file in .git folder to github repository, CLICK ENTER 
+ * 9). git remote add origin https://github.com/Okomoses/dsa-sa-class.git: to add file in .git folder to github repository, CLICK ENTER 
  * 10). git remote -v: to see the remote/origin that is tracking the local files changes, 
  * 11). git branch: "main branch by default" to see the list of branch (this help to see version of the code in main branch), 
  * 12). git -m main: to change/set main branch as master branch so as to see the version of the code in master branch, 
